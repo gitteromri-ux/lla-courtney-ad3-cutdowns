@@ -47,6 +47,16 @@ p.note{font-weight:300;font-size:18px;color:var(--soft);max-width:860px;margin-t
 p.note b{color:var(--ink);font-weight:500}
 .fiximg{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;margin-top:24px}
 .cap{display:flex;justify-content:space-around;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--sky);margin-top:10px}
+.fmt{margin-top:34px;border-top:1px solid var(--line);padding-top:26px}
+.fmt h3{font-size:clamp(26px,3.4vw,38px);font-weight:200;font-style:italic;line-height:1}
+.fmt h3 small{font-size:.42em;font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);font-weight:400;margin-left:.5em}
+.fmtgrid{display:grid;grid-template-columns:1.7778fr 1fr;gap:22px;align-items:start;margin-top:18px}
+.fmtgrid video{margin-top:0}
+video.sq{aspect-ratio:1/1}
+video.vt{aspect-ratio:9/16}
+.fmtgrid .lab{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--sky);margin:0 0 10px}
+.fmtgrid .row{margin-top:14px}
+.fmtgrid a.btn{padding:13px 24px;font-size:16px}
 footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);font-size:15px;font-weight:300;color:var(--soft);text-align:center}
 @media (max-width:720px){
  .wrap{padding:44px 16px 90px}
@@ -56,6 +66,8 @@ footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);font-si
  nav.jump a{padding:11px 20px}
  .kicker{font-size:10.5px;letter-spacing:.2em;white-space:nowrap}
  a.btn{width:100%;text-align:center}
+ .fmtgrid{grid-template-columns:1fr}
+ video.vt{max-width:78%;margin-left:auto;margin-right:auto}
 }
 </style>
 </head>
@@ -104,6 +116,54 @@ footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);font-si
 <div><h3>Cut</h3><ul><li>"Every influencer, every headline" passage</li><li>The direct path and "whole path" lines</li><li>Blueprint card and the Harvard proof</li><li>Biomarker montage and the faculty page</li></ul></div>
 </div>
 </article>
+
+<h2 class="sec" id="formats">Square and vertical</h2>
+<p class="note">Each cut is also built for the phone: square for the Facebook and Instagram feed, vertical for Reels and Stories. The full picture is kept, so no caption or title is cropped, and the hook sits above it in the brand type. On the vertical file the lower third is left clear on purpose, because Reels places its caption and button there.</p>
+<div class="fmt" id="f60">
+<h3>60<small>sec</small></h3>
+<div class="fmtgrid">
+<div>
+<p class="lab">Square 1:1 · Feed</p>
+<video class="sq" controls playsinline preload="none" poster="img/LLA_Courtney_Ad3_60s_1x1_thumbnail.jpg" src="media/LLA_Courtney_Ad3_60s_1x1.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_60s_1x1.mp4" download>Download square MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_60s_1x1_thumbnail.jpg" download>Square cover</a></div>
+</div>
+<div>
+<p class="lab">Vertical 9:16 · Reels</p>
+<video class="vt" controls playsinline preload="none" poster="img/LLA_Courtney_Ad3_60s_9x16_thumbnail.jpg" src="media/LLA_Courtney_Ad3_60s_9x16.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_60s_9x16.mp4" download>Download vertical MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_60s_9x16_thumbnail.jpg" download>Vertical cover</a></div>
+</div>
+</div>
+</div>
+<div class="fmt" id="f45">
+<h3>45<small>sec</small></h3>
+<div class="fmtgrid">
+<div>
+<p class="lab">Square 1:1 · Feed</p>
+<video class="sq" controls playsinline preload="none" poster="img/LLA_Courtney_Ad3_45s_1x1_thumbnail.jpg" src="media/LLA_Courtney_Ad3_45s_1x1.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_45s_1x1.mp4" download>Download square MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_45s_1x1_thumbnail.jpg" download>Square cover</a></div>
+</div>
+<div>
+<p class="lab">Vertical 9:16 · Reels</p>
+<video class="vt" controls playsinline preload="none" poster="img/LLA_Courtney_Ad3_45s_9x16_thumbnail.jpg" src="media/LLA_Courtney_Ad3_45s_9x16.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_45s_9x16.mp4" download>Download vertical MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_45s_9x16_thumbnail.jpg" download>Vertical cover</a></div>
+</div>
+</div>
+</div>
+<div class="fmt" id="f30">
+<h3>30<small>sec</small></h3>
+<div class="fmtgrid">
+<div>
+<p class="lab">Square 1:1 · Feed</p>
+<video class="sq" controls playsinline preload="none" poster="img/LLA_Courtney_Ad3_30s_1x1_thumbnail.jpg" src="media/LLA_Courtney_Ad3_30s_1x1.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_30s_1x1.mp4" download>Download square MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_30s_1x1_thumbnail.jpg" download>Square cover</a></div>
+</div>
+<div>
+<p class="lab">Vertical 9:16 · Reels</p>
+<video class="vt" controls playsinline preload="none" poster="img/LLA_Courtney_Ad3_30s_9x16_thumbnail.jpg" src="media/LLA_Courtney_Ad3_30s_9x16.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_30s_9x16.mp4" download>Download vertical MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_30s_9x16_thumbnail.jpg" download>Vertical cover</a></div>
+</div>
+</div>
+</div>
 
 <h2 class="sec" id="spelling">Two things in the approved ad</h2>
 <p class="note">The three files above keep the picture exactly as the approved 75 second ad. That ad carries two slips, so the same three cuts are also ready here with both corrected and nothing else changed.</p>

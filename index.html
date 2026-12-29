@@ -20,8 +20,8 @@ header{text-align:center;margin-bottom:28px}
 h1{font-weight:200;font-style:italic;font-size:clamp(40px,6.4vw,80px);line-height:1.04;margin:20px 0 18px;text-wrap:balance}
 h1 em{color:var(--sky);font-weight:200}
 .sub{font-weight:300;font-size:clamp(18px,2vw,23px);color:var(--soft);max-width:760px;margin:0 auto;text-wrap:balance}
-nav.jump{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:10px;padding:16px 0;margin:34px 0 8px;background:linear-gradient(180deg,rgba(4,16,31,.96) 66%,rgba(4,16,31,0))}
-nav.jump a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:12px 30px;font-size:clamp(16px,2vw,20px);font-weight:400;letter-spacing:.1em;transition:background .18s,border-color .18s,color .18s}
+nav.jump{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:10px;padding:16px 0;margin:34px 0 8px;pointer-events:none}
+nav.jump a{pointer-events:auto;background:rgba(4,16,31,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:12px 30px;font-size:clamp(16px,2vw,20px);font-weight:400;letter-spacing:.1em;transition:background .18s,border-color .18s,color .18s}
 nav.jump a:hover,nav.jump a:focus-visible{background:var(--blue);border-color:var(--blue);outline:none}
 .card{background:linear-gradient(180deg,rgba(14,44,98,.5),rgba(6,18,38,.55));border:1px solid var(--line);border-radius:24px;padding:34px;margin-top:40px;box-shadow:0 34px 90px -46px #000;scroll-margin-top:96px}
 .top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}

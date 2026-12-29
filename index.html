@@ -19,6 +19,7 @@ header{text-align:center;margin-bottom:28px}
 .kicker{font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--sky)}
 h1{font-weight:200;font-style:italic;font-size:clamp(40px,6.4vw,80px);line-height:1.04;margin:20px 0 18px;text-wrap:balance}
 h1 em{color:var(--sky);font-weight:200}
+.covernote{font-weight:300;font-size:15px;color:var(--soft);margin-top:12px}
 .sub{font-weight:300;font-size:clamp(18px,2vw,23px);color:var(--soft);max-width:760px;margin:0 auto;text-wrap:balance}
 nav.jump{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:10px;padding:16px 0;margin:34px 0 8px;pointer-events:none}
 nav.jump a{pointer-events:auto;background:rgba(4,16,31,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:12px 30px;font-size:clamp(16px,2vw,20px);font-weight:400;letter-spacing:.1em;transition:background .18s,border-color .18s,color .18s}
@@ -63,7 +64,7 @@ footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);font-si
 <header>
 <div class="kicker">Longevity Life Academy · Ad 3 · Courtney</div>
 <h1>One ad. <em>Three lengths.</em></h1>
-<div class="sub">Cut from the approved 75 second ad. Same picture, same voice, same music, same sign-off. Only the length changes.</div>
+<div class="sub">Cut from the approved 75 second ad. Same picture, same voice, same music, same sign-off. Only the length changes. Each cut comes with its own cover.</div>
 </header>
 
 <nav class="jump" aria-label="Versions">
@@ -74,8 +75,8 @@ footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);font-si
 <article class="card" id="v60">
 <div class="top"><div class="len">60<small>seconds</small></div><div class="spec">1920 x 1080 · 30 fps · 60.00 s</div></div>
 <p class="say">The full story, tighter. <b>The problem, the direct path, the six pillars, the Harvard proof, the live course, the faculty.</b></p>
-<video controls playsinline preload="metadata" poster="img/poster60.jpg" src="media/LLA_Courtney_Ad3_60s.mp4"></video>
-<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_60s.mp4" download>Download 60 sec MP4</a></div>
+<video controls playsinline preload="metadata" poster="img/LLA_Courtney_Ad3_60s_thumbnail.jpg" src="media/LLA_Courtney_Ad3_60s.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_60s.mp4" download>Download 60 sec MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_60s_thumbnail.jpg" download>Download cover image</a></div>
 <div class="cols">
 <div><h3>Kept</h3><ul><li>Logo open and the "thousand voices" hook</li><li>"Every influencer, every headline" and the direct path</li><li>Six pillars, named one by one</li><li>Tailored Longevity Blueprint</li><li>Harvard, 120,000 adults, 14 extra years</li><li>18 live sessions, biomarkers, faculty</li><li>Courtney sign-off and Enroll Now end card</li></ul></div>
 <div><h3>Cut</h3><ul><li>"Calmly, with no hype and nothing to push"</li><li>"Like a real curriculum, not a pile of tips"</li><li>"The science already did the hard part"</li><li>About 8 seconds of the class grid and sensor montage</li></ul></div>
@@ -85,8 +86,8 @@ footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);font-si
 <article class="card" id="v45">
 <div class="top"><div class="len">45<small>seconds</small></div><div class="spec">1920 x 1080 · 30 fps · 45.00 s</div></div>
 <p class="say">Problem, plan, proof. <b>The hook goes straight to the six pillars, then Harvard, then the live course.</b></p>
-<video controls playsinline preload="metadata" poster="img/poster45.jpg" src="media/LLA_Courtney_Ad3_45s.mp4"></video>
-<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_45s.mp4" download>Download 45 sec MP4</a></div>
+<video controls playsinline preload="metadata" poster="img/LLA_Courtney_Ad3_45s_thumbnail.jpg" src="media/LLA_Courtney_Ad3_45s.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_45s.mp4" download>Download 45 sec MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_45s_thumbnail.jpg" download>Download cover image</a></div>
 <div class="cols">
 <div><h3>Kept</h3><ul><li>Logo open and the "thousand voices" hook</li><li>"So here's the whole path, laid out plainly in six pillars"</li><li>Six pillars, named one by one</li><li>Tailored Longevity Blueprint</li><li>Harvard, 120,000 adults, 14 extra years</li><li>18 Live Session Course</li><li>Courtney sign-off and Enroll Now end card</li></ul></div>
 <div><h3>Cut</h3><ul><li>"Every influencer, every headline" passage</li><li>"The direct path to longevity" and the two asides</li><li>"The science already did the hard part"</li><li>Biomarker montage and the faculty page</li></ul></div>
@@ -96,26 +97,28 @@ footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);font-si
 <article class="card" id="v30">
 <div class="top"><div class="len">30<small>seconds</small></div><div class="spec">1920 x 1080 · 30 fps · 30.00 s</div></div>
 <p class="say">The offer in one breath. <b>The hook, the six pillars, the live course, the name.</b></p>
-<video controls playsinline preload="metadata" poster="img/poster30.jpg" src="media/LLA_Courtney_Ad3_30s.mp4"></video>
-<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_30s.mp4" download>Download 30 sec MP4</a></div>
+<video controls playsinline preload="metadata" poster="img/LLA_Courtney_Ad3_30s_thumbnail.jpg" src="media/LLA_Courtney_Ad3_30s.mp4"></video>
+<div class="row"><a class="btn solid" href="media/LLA_Courtney_Ad3_30s.mp4" download>Download 30 sec MP4</a><a class="btn" href="img/LLA_Courtney_Ad3_30s_thumbnail.jpg" download>Download cover image</a></div>
 <div class="cols">
 <div><h3>Kept</h3><ul><li>Logo open and the "thousand voices" hook</li><li>Six pillars, named one by one</li><li>18 Live Session Course</li><li>Courtney sign-off and Enroll Now end card</li></ul></div>
 <div><h3>Cut</h3><ul><li>"Every influencer, every headline" passage</li><li>The direct path and "whole path" lines</li><li>Blueprint card and the Harvard proof</li><li>Biomarker montage and the faculty page</li></ul></div>
 </div>
 </article>
 
-<h2 class="sec" id="spelling">One spelling note</h2>
-<p class="note">The approved 75 second ad spells the third pillar <b>MOUVEMENT</b>. The three files above keep the picture exactly as approved, so they carry the same spelling. The same three cuts are ready here with the label corrected to <b>MOVEMENT</b> and nothing else changed.</p>
+<h2 class="sec" id="spelling">Two things in the approved ad</h2>
+<p class="note">The three files above keep the picture exactly as the approved 75 second ad. That ad carries two slips, so the same three cuts are also ready here with both corrected and nothing else changed.</p>
+<p class="note"><b>1. Spelling.</b> The third pillar reads <b>MOUVEMENT</b>. Corrected to <b>MOVEMENT</b>.</p>
+<p class="note"><b>2. The ending.</b> The Enroll Now card shows for half a second, then the picture cuts to a particle figure for the last 2.6 seconds. Corrected so the Enroll Now card holds to the end.</p>
 <img class="fiximg" src="img/spelling.jpg" alt="The pillar label as it appears in the approved ad, MOUVEMENT, beside the corrected label, MOVEMENT" width="1920" height="280" loading="lazy">
 <div class="cap"><span>As approved</span><span>Corrected</span></div>
 <div class="row">
-<a class="btn" href="media/LLA_Courtney_Ad3_60s_MOVEMENT_spelling_fix.mp4" download>60 sec, corrected spelling</a>
-<a class="btn" href="media/LLA_Courtney_Ad3_45s_MOVEMENT_spelling_fix.mp4" download>45 sec, corrected spelling</a>
-<a class="btn" href="media/LLA_Courtney_Ad3_30s_MOVEMENT_spelling_fix.mp4" download>30 sec, corrected spelling</a>
+<a class="btn" href="media/LLA_Courtney_Ad3_60s_corrected.mp4" download>60 sec, corrected</a>
+<a class="btn" href="media/LLA_Courtney_Ad3_45s_corrected.mp4" download>45 sec, corrected</a>
+<a class="btn" href="media/LLA_Courtney_Ad3_30s_corrected.mp4" download>30 sec, corrected</a>
 </div>
 
 <h2 class="sec" id="eddie">Editable timelines in Eddie</h2>
-<p class="note">Each cut is also saved as a timeline in the Eddie project, with a review page where notes can be left at the timecode.</p>
+<p class="note">Each cut is also saved as a timeline in the Eddie project, with a review page where notes can be left at the timecode. The timelines follow the approved picture.</p>
 <div class="row">
 <a class="btn" href="https://app.heyeddie.ai/review/qJSHxps3L7lYtBkAUzWOGw" target="_blank" rel="noopener">Review 60 sec</a>
 <a class="btn" href="https://app.heyeddie.ai/review/0EuqNhNpNI3nMO9jVw5Fpw" target="_blank" rel="noopener">Review 45 sec</a>
